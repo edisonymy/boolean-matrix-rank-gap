@@ -1,0 +1,4 @@
+{
+ "title": "A uniform rank gap for Boolean matrices in odd characteristic",
+ "description": "A 0/1 matrix with distinct rows and distinct columns, k rows, c columns and rank d over a field of characteristic other than two, with 36 <= d <= 3 log2(c), satisfies d >= (1+1/359) log2(k). This proves the suspicion of Bukh, Chao and Zheng (arXiv 2509.00586) that the constant in their rank lemma can be made independent of the prime. The proof was found with AI (GPT-6.3 Astra in Codex) and checked by Claude. It has not yet been checked by an outside mathematician."
+}
